@@ -33,6 +33,8 @@ section:first-of-type { border-top: none; }
 .topbar .wrap { display: flex; justify-content: space-between; align-items: center; padding-top: 13px; padding-bottom: 13px; gap: 20px; }
 .brand { font-family: var(--font-mono); font-size: 13px; letter-spacing: .04em; color: var(--ink); white-space: nowrap; }
 .brand b { color: var(--signal); font-weight: 700; }
+a.brand { text-decoration: none; }
+a.brand:hover { color: var(--signal); }
 .nav { display: flex; gap: 24px; }
 .navlink { font-family: var(--font-mono); font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); text-decoration: none; padding: 6px 0; border-bottom: 2px solid transparent; transition: color .2s ease, border-color .2s ease; }
 .navlink:hover { color: var(--ink); }
