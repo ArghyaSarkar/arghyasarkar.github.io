@@ -177,3 +177,13 @@ a { color: var(--signal); }
 .cards-grid .card.soon { opacity: .74; box-shadow: none; }
 @media (max-width: 880px) { .cards-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 560px) { .cards-grid { grid-template-columns: 1fr; } }
+
+/* name page */
+.namecard { display: grid; grid-template-columns: 170px 1fr; margin: 0; max-width: 760px; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); box-shadow: var(--shadow); }
+.namecard dt { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--signal); padding: 24px 22px; border-top: 1px solid var(--line-soft); }
+.namecard dd { margin: 0; padding: 22px 26px 22px 0; color: var(--ink-soft); border-top: 1px solid var(--line-soft); }
+.namecard dt:first-of-type, .namecard dd:first-of-type { border-top: none; }
+.namecard a { color: var(--signal); }
+.say-big { font-family: var(--font-display); font-weight: 700; font-size: 1.9rem; letter-spacing: -0.02em; color: var(--ink); }
+.say-native { font-size: 1.3rem; color: var(--muted); margin-left: 10px; }
+@media (max-width: 560px) { .namecard { grid-template-columns: 1fr; } .namecard dt { padding: 20px 20px 4px; } .namecard dd { padding: 0 20px 20px; border-top: none; } }
