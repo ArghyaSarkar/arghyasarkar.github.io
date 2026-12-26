@@ -39,6 +39,9 @@ a.brand:hover { color: var(--signal); }
 .navlink { font-family: var(--font-mono); font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); text-decoration: none; padding: 6px 0; border-bottom: 2px solid transparent; transition: color .2s ease, border-color .2s ease; }
 .navlink:hover { color: var(--ink); }
 .navlink[aria-current="page"] { color: var(--ink); border-bottom-color: var(--signal); }
+.share { background: none; border: none; border-bottom: 2px solid transparent; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+.share .ic { width: 14px; height: 14px; }
+.share:focus-visible { outline: 2px solid var(--signal); outline-offset: 3px; }
 
 .hero .wrap { padding-top: 92px; padding-bottom: 30px; }
 .hero h1 { font-size: clamp(2.35rem, 5.4vw, 4.05rem); line-height: 1.03; letter-spacing: -0.028em; margin: 0 0 26px; max-width: 20ch; }
@@ -117,7 +120,11 @@ footer { border-top: 1px solid var(--line); }
 footer .wrap { padding: 40px 28px; display: flex; justify-content: space-between; align-items: baseline; gap: 20px; flex-wrap: wrap; }
 footer .fn { font-family: var(--font-mono); font-size: 13px; color: var(--muted); letter-spacing: .03em; }
 footer .fn b { color: var(--ink); }
-footer a { color: var(--signal); }
+footer a { color: var(--signal); text-decoration: none; }
+footer a:hover { color: var(--ink); }
+footer .links { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+footer .links a { display: inline-flex; align-items: center; gap: 7px; }
+footer .ic { width: 15px; height: 15px; flex: none; }
 
 a { color: var(--signal); }
 :focus-visible { outline: 2px solid var(--signal); outline-offset: 3px; border-radius: 2px; }
@@ -189,3 +196,4 @@ a { color: var(--signal); }
 .say-big { font-family: var(--font-display); font-weight: 700; font-size: 1.9rem; letter-spacing: -0.02em; color: var(--ink); }
 .say-native { font-size: 1.3rem; color: var(--muted); margin-left: 10px; }
 @media (max-width: 560px) { .namecard { grid-template-columns: 1fr; } .namecard dt { padding: 20px 20px 4px; } .namecard dd { padding: 0 20px 20px; border-top: none; } }
+@media (max-width: 520px) { footer .links { display: grid; grid-template-columns: auto auto; justify-content: start; gap: 10px 28px; } }
