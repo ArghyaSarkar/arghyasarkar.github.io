@@ -196,4 +196,4 @@ a { color: var(--signal); }
 .say-big { font-family: var(--font-display); font-weight: 700; font-size: 1.9rem; letter-spacing: -0.02em; color: var(--ink); }
 .say-native { font-size: 1.3rem; color: var(--muted); margin-left: 10px; }
 @media (max-width: 560px) { .namecard { grid-template-columns: 1fr; } .namecard dt { padding: 20px 20px 4px; } .namecard dd { padding: 0 20px 20px; border-top: none; } }
-@media (max-width: 520px) { footer .links { display: grid; grid-template-columns: auto auto; justify-content: start; gap: 10px 28px; } }
+@media (max-width: 520px) { footer .role { display: none; } footer .links { display: grid; grid-template-columns: auto auto; justify-content: start; gap: 10px 28px; } }
